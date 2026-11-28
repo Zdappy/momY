@@ -124,7 +124,6 @@ body.opened #hero [data-stage]{animation:rise .95s cubic-bezier(.2,.7,.2,1) both
 .paper p{margin:0 0 1.1em}
 .paper .greeting{font-size:1.55rem;font-weight:700;font-style:italic;color:#7a2f52}
 .paper .date{color:#a06a54;font-size:.92rem;font-family:var(--font-b);font-weight:600}
-.paper .party{text-align:center;font-size:clamp(1.25rem,3.4vw,1.5rem);font-weight:800;margin:1.4em 0}
 .paper .ps{font-size:.98rem;font-style:italic;color:#8a5540}
 .paper .sign{text-align:right;font-style:italic;font-size:1.35rem;color:#7a2f52;margin:1.4em 0 0}
 .paper .seal{position:absolute;bottom:20px;left:24px;width:70px;opacity:.92;transform:rotate(-12deg)}
@@ -379,20 +378,17 @@ footer svg{width:15px;height:15px;fill:var(--rose);animation:beat 2.6s infinite}
     <h2 class="display" data-reveal style="--d:.08s">Письмо маме</h2>
     <p class="sub" data-reveal style="--d:.16s">Самое главное мы собрали здесь — в одном письме от всех твоих детей.</p>
 
-    <!-- Текст письма можно менять прямо здесь -->
-        <article class="paper" data-reveal style="--d:.2s">
+    <!-- Текст письма можно поменять прямо здесь -->
+    <article class="paper" data-reveal style="--d:.2s">
       <p class="date" id="letterDate" data-reveal>29 ноября</p>
       <p class="greeting" data-reveal style="--d:.05s">Дорогая наша <span data-mom>мамочка</span>!</p>
-      <p data-reveal style="--d:.1s">Сегодня твой день — День матери! Это очень важный праздник, ведь мама — это та, которая подарила нам жизнь.</p>
-      <p data-reveal style="--d:.15s">Спасибо за бессонные ночи у наших кроватей, за сказки на ночь и за терпение. Спасибо за теплоту и поддержку. Ты достойно вырастила нас и растишь до сих пор!</p>
-      <p data-reveal style="--d:.2s">Никуше очень повезло, что именно ты её мама, — она вырастет такой же красивой, доброй и умной, как ты! А мы уже выросли, но всё равно мы будем всегда маленькими для тебя!</p>
-      <p data-reveal style="--d:.25s">А ты всегда будешь нашей мамой — самой лучшей!!!</p>
-      <p data-reveal style="--d:.3s;text-align:center;font-size:1.35rem;font-weight:800;margin:1.4em 0"><span class="grad">И маме всегда 18!!!</span> 🎉</p>
-      <p data-reveal style="--d:.35s">Ты научила нас любить, дружить, не сдаваться и верить в себя. Я каждый раз восхищаюсь твоим энтузиазмом, тем, как ты идёшь к своим целям и достигаешь их, — это даёт мне веру и опору тоже идти дальше, несмотря ни на что.</p>
-      <p data-reveal style="--d:.4s">Мы не всегда говорим вслух о любви, о том, как мы любим тебя, но каждый из нас и так прекрасно знает, что мы любимы тобой, а ты любима нами. Любовь — это не только слова, но и действия. Любовь — она незрима, её можно почувствовать.</p>
-      <p data-reveal style="--d:.45s">Будь здорова — это самое главное. Чаще улыбайся и побольше отдыхай — ты это заслужила как никто другой. А мы будем рядом.</p>
-      <p class="ps" data-reveal style="--d:.5s">P.S. Это место мы сделали сами — чтобы ты всегда могла вернуться сюда и вспомнить, как сильно мы тебя любим.</p>
-      <p class="sign" data-reveal style="--d:.55s">Твои дети ❤</p>
+      <p data-reveal style="--d:.1s">Сегодня твой день — и мы хотим, чтобы ты знала: всё самое тёплое, что есть в нас, — от тебя.</p>
+      <p data-reveal style="--d:.15s">Спасибо за бессонные ночи у наших кроватей, за сказки на ночь и за терпение, которого хватало на всех нас. Спасибо за твои руки — самые добрые на свете, и за голос, который успокаивает лучше любых слов.</p>
+      <p data-reveal style="--d:.2s">Ты научила нас любить, дружить, не сдаваться и верить в себя. Каждый из нас несёт в себе частичку твоего тепла — и куда бы мы ни пошли, ты всегда с нами.</p>
+      <p data-reveal style="--d:.25s">Прости, что не всегда говорим это вслух. Но мы любим тебя. Очень. Всегда. И каждый кадр в этом фильме — маленькое доказательство.</p>
+      <p data-reveal style="--d:.3s">Будь здорова, чаще улыбайся и позволяй себе отдыхать — ты это заслужила как никто. А мы будем рядом: звонить чаще, обнимать крепче и беречь тебя.</p>
+      <p class="ps" data-reveal style="--d:.35s">P.S. Это место мы сделали сами — чтобы ты всегда могла вернуться сюда и вспомнить, как сильно мы тебя любим.</p>
+      <p class="sign" data-reveal style="--d:.4s"><span data-from>Твои дети</span> ❤</p>
       <svg class="seal" viewBox="0 0 80 80" aria-hidden="true">
         <circle cx="40" cy="40" r="34" fill="#c22b57"/><circle cx="40" cy="40" r="34" fill="none" stroke="#ffd9a0" stroke-width="2" stroke-dasharray="4 5"/>
         <circle cx="40" cy="40" r="25" fill="#d9436e"/>
@@ -505,7 +501,7 @@ footer svg{width:15px;height:15px;fill:var(--rose);animation:beat 2.6s infinite}
       <svg class="end-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.2-4.7-9.6-9C.5 8.5 2.6 5 6 5c2.1 0 3.3 1.1 4 2.3C10.7 6.1 11.9 5 14 5c3.4 0 5.5 3.5 3.6 7-2.4 4.3-9.6 9-9.6 9z"/></svg>
       <h2><span class="grad">Спасибо, мама ❤</span></h2>
       <p class="end-p">Каждый кадр — про тебя. Мы тебя очень любим.</p>
-      <p class="end-from">— <span data-from>Твои дети</span></p>
+      <p class="end-from">— твои дети</p>
       <div class="end-actions">
         <button class="btn btn-primary" id="endLetterBtn" type="button">💌 Читать письмо</button>
         <button class="btn btn-ghost" id="endReplayBtn" type="button">🎬 Пересмотреть</button>
@@ -577,10 +573,11 @@ const pick = a => a[Math.floor(Math.random()*a.length)];
 const nat = (a,b) => a.localeCompare(b, undefined, {numeric:true, sensitivity:'base'});
 const App = { opened:false };
 
-const CAPTIONS = ['Сколько тепла в одном кадре','Этот момент хочется прожить ещё раз','Здесь живёт счастье',
-  'Улыбка, которая согревает','Спасибо за это воспоминание','Время, которое хочется остановить',
-  'Самые родные глаза','Мы — самые счастливые, потому что ты у нас есть',
-  'Каждый кадр — частичка нашей любви','Это было недавно, а будто вчера'];
+const CAPTIONS = ['Сколько тепла в одном кадре','Самая красивая❤️‍🔥','Здесь живёт счастье',
+    'Улыбка, которая согревает','Самая любимая❤️','Мы тебя любим💝',
+    'Самые родные глаза','Мы — самые счастливые, потому что ты у нас есть',
+    'Каждый кадр — частичка нашей любви','Самая лучшая мама на свете💗', 'Я горжусь тобой💘',
+    'Ты меня вдохновляешь', 'Ты наш авторитет'];
 const capFor = i => CONFIG.captions[i] || CAPTIONS[i % CAPTIONS.length];
 
 /* ================================================================
@@ -664,7 +661,7 @@ const Music = (() => {
   function reason(){
     const f=fails[0];
     if(!f) return '♪ Музыка не заиграла.';
-    if(f.code===4) return '♪ Браузер не может прочитать <b>'+f.src+'</b>: внутри файл — не MP3 (или он повреждён). ';
+    if(f.code===4) return '♪ Браузер не может прочитать <b>'+f.src+'</b>: внутри файл — не MP3 (или он повреждён). '+'';
     if(f.code===3) return '♪ Файл <b>'+f.src+'</b> повреждён — браузер не смог его расшифровать. ';
     if(f.code===2) return '♪ Не удалось загрузить <b>'+f.src+'</b> (ошибка сети или хостинга). ';
     return '♪ Файл <b>'+f.src+'</b> не найден рядом со страницей. ';
